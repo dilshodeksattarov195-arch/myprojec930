@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helperdecrypt",
+        "uuid": 8257470,
+        "checksum": "x2qm6"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
